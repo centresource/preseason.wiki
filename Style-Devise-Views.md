@@ -3,6 +3,7 @@
 Here are instructions on how to style Sign In, Sign Up, Reset Password, Forgot Password, etc when Devise is used for authentication.
 
 1. Create new Preseason app
+  
   ```
   gem install preseason
   preseason my-new-app
@@ -16,6 +17,7 @@ Here are instructions on how to style Sign In, Sign Up, Reset Password, Forgot P
   Will this app be deployed to Heroku? [y/n] n
   Will this app need to support Internet Explorer 8 (install selectivizr.js and respond.js)? [y/n] n
   ```
+
 2. Run database migrations
   ```
   rake db:create
