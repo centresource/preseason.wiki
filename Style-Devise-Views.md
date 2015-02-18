@@ -7,7 +7,6 @@ Here are instructions on how to style Sign In, Sign Up, Reset Password, Forgot P
 gem install preseason
 preseason my-new-app
 What db will you be using? [postgres, mysql, sqlite] postgres
-What db will you be using? [postgres, mysql, sqlite] postgres
 What is your postgres database username? (leave blank for `whoami`)
 What is your postgres database password? (leave blank for none)
 Will you be using Factory Girl? [y/n] n
