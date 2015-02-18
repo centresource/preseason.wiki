@@ -32,6 +32,7 @@ Here are instructions on how to style Sign In, Sign Up, Forgot Password, etc whe
 4. Visit Devise pages
   
   ```
+  rails server
   http://lvh.me:3000/users/sign_in
   http://lvh.me:3000/users/sign_up
   http://lvh.me:3000/users/password/new
