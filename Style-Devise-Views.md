@@ -46,4 +46,5 @@ Here are instructions on how to style Sign In, Sign Up, Forgot Password, etc whe
   app/views/devise/passwords/new.html.erb
   ```
 6. Add styling to `app/assets/stylesheets`
-7. Congrats. You've made the back end developer's life easier.
+7. If there isn't currently a Rails repo for this project, feel free to create a new repo and commit this. 
+8. Congrats. You've made the back end developer's life easier.
