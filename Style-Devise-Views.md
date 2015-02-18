@@ -19,23 +19,32 @@ Here are instructions on how to style Sign In, Sign Up, Reset Password, Forgot P
   ```
 
 2. Run database migrations
+  
   ```
   rake db:create
   rake db:migrate
   ```
+
 3. Create Devise views
+  
   ```
   rails generate devise:views
   ```
+
 4. Visit Devise pages
+  
   ```
   http://lvh.me:3000/users/sign_in
   http://lvh.me:3000/users/sign_up
   http://lvh.me:3000/users/password/new
   ```
-5. Style associated markup
+
+5. Style associated file markup (if needed)
+  
   ```
   app/views/devise/sessions/new.html.erb
   app/views/devise/registrations/new.html.erb
   app/views/devise/passwords/new.html.erb
   ```
+6. Add styling to `app/assets/stylesheets`
+7. Congrats. You've made the back end developer's life easier.
