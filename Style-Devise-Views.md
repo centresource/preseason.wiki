@@ -1,5 +1,3 @@
-# Style Devise Views
-
 Here are instructions on how to style Sign In, Sign Up, Reset Password, Forgot Password, etc when Devise is used for authentication.
 
 1. Create new Preseason app
